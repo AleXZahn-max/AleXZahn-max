@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 54" width="860" height="54" fill="none">
+  <defs>
+    <linearGradient id="lineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7eb3" stop-opacity="0" />
+      <stop offset="65%" stop-color="#a855f7" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#ff7eb3" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="lineRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7eb3" stop-opacity="1" />
+      <stop offset="35%" stop-color="#a855f7" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#ff7eb3" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pillBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7eb3">
+        <animate attributeName="stop-color" values="#ff7eb3;#c084fc;#db2777;#ff7eb3" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#ff7eb3;#ec4899;#a855f7" dur="5s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#fbcfe8" />
+      <stop offset="100%" stop-color="#ff7eb3" />
+    </linearGradient>
+    <radialGradient id="pulse" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="45%" stop-color="#ff7eb3" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#ff7eb3" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+
+  <line x1="10" y1="27" x2="314" y2="27" stroke="url(#lineLeft)" stroke-width="1.5" />
+  <line x1="546" y1="27" x2="850" y2="27" stroke="url(#lineRight)" stroke-width="1.5" />
+
+  <circle cx="10" cy="27" r="4.5" fill="url(#pulse)">
+    <animate attributeName="cx" values="10;312;312" keyTimes="0;0.55;1" dur="4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.35;0.55;1" dur="4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="850" cy="27" r="4.5" fill="url(#pulse)">
+    <animate attributeName="cx" values="850;548;548" keyTimes="0;0.55;1" dur="4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.35;0.55;1" dur="4s" repeatCount="indefinite" />
+  </circle>
+
+  <rect x="324" y="10" width="212" height="34" rx="17" fill="#130f1e" stroke="url(#pillBorder)" stroke-width="1.4" />
+
+  <circle cx="344" cy="27" r="3" fill="#ff7eb3">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="516" cy="27" r="3" fill="#c084fc">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+
+  <text x="430" y="31.5" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="url(#textGrad)" letter-spacing="2.4">TECH STACK</text>
+</svg>
