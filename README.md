@@ -41,10 +41,10 @@
 <br/>
 
 <a href="https://github.com/AleXZahn-max/appmgr">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AleXZahn-max&repo=appmgr&bg_color=135,0d1117,1a1025,2b1028&title_color=ff7eb3&text_color=cbd5e1&icon_color=c084fc&border_color=30363d&border_radius=10" alt="appmgr" />
+  <img src="./card-appmgr.svg" alt="appmgr" width="49%" />
 </a>
 <a href="https://github.com/AleXZahn-max/claude-claw-d-run">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AleXZahn-max&repo=claude-claw-d-run&bg_color=135,0d1117,1a1025,2b1028&title_color=ff7eb3&text_color=cbd5e1&icon_color=c084fc&border_color=30363d&border_radius=10" alt="claude-claw-d-run" />
+  <img src="./card-clawd.svg" alt="claude-claw-d-run" width="49%" />
 </a>
 
 </div>
@@ -57,16 +57,11 @@
 
 <br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=AleXZahn-max&show_icons=true&include_all_commits=true&count_private=true&bg_color=135,0d1117,1a1025,2b1028&title_color=ff7eb3&text_color=e2e8f0&icon_color=c084fc&border_color=30363d&border_radius=10" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AleXZahn-max&layout=compact&bg_color=135,0d1117,1a1025,2b1028&title_color=ff7eb3&text_color=e2e8f0&border_color=30363d&border_radius=10" alt="Top Languages" />
-
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com?user=AleXZahn-max&background=135,0d1117,221024&border=30363d&stroke=30363d&ring=ff7eb3&fire=f472b6&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff7eb3&sideLabels=cbd5e1&dates=94a3b8&border_radius=10" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AleXZahn-max&bg_color=0d1117&color=e2e8f0&line=ff7eb3&point=c084fc&area=true&area_color=db2777&border_color=30363d&radius=10&custom_title=Contribution%20Activity" alt="Activity Graph" width="100%" />
+<img src="https://raw.githubusercontent.com/AleXZahn-max/AleXZahn-max/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
 
 </div>
 
